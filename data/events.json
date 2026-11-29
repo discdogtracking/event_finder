@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-28T14:59:20Z",
-  "count": 101,
+  "last_updated": "2026-11-29T14:58:40Z",
+  "count": 100,
   "events": [
     {
       "id": "1206fd98aedec7adcd81ba69dfadfe794d05a1f97b9a9c991efa851b8d63f2f5",
@@ -79,35 +79,6 @@
         "event_dates": [
           "11/28/2026",
           "11/29/2026"
-        ]
-      }
-    },
-    {
-      "id": "7546e3d1cfd5b5fed529de10de0a28cbb53ddc31b37b91ef82a633348a08efe5",
-      "title": "Cincinnati, OH, US - Nov 28th - The Wonderdog Show",
-      "url": "https://updogchallenge.com/events/cincinnati-oh-us-nov-28th-the-wonderdog-show/",
-      "details": {
-        "title": "Cincinnati, OH, US – Nov 28th – The Wonderdog Show",
-        "club_name": "The Wonderdog Show",
-        "contact_name": "Ariel Faeth",
-        "contact_email": "wonderdogshow@gmail.com",
-        "event_address": "1501 Sherman Ave, Cincinnati, Ohio 45212, United States",
-        "start_date": "11/28/2026",
-        "start_date_iso": "2026-11-28T00:00:00",
-        "notification_date": "2026-11-28",
-        "end_date": "11/28/2026",
-        "end_date_iso": "2026-11-28T00:00:00",
-        "start_time": "10:00 AM",
-        "end_time": "4:00 PM",
-        "games": [
-          "Boom!",
-          "Far Out",
-          "Freestyle"
-        ],
-        "additional_event_information_for_participants": "points only event",
-        "when_text": "11/28/2026",
-        "event_dates": [
-          "11/28/2026"
         ]
       }
     },
