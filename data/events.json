@@ -1,34 +1,7 @@
 {
-  "last_updated": "2026-11-30T18:12:17Z",
-  "count": 93,
+  "last_updated": "2026-12-02T01:02:02Z",
+  "count": 92,
   "events": [
-    {
-      "id": "6950a92eacc9144713f9fa257751eca4f439a4b98e94ad5ae89fa3f1f8156a25",
-      "title": "Cambridge, MN, US - Dec 1st - Happy Dog Lodge",
-      "url": "https://updogchallenge.com/events/cambridge-mn-us-dec-1st-happy-dog-lodge/",
-      "details": {
-        "title": "Cambridge, MN, US – Dec 1st – Happy Dog Lodge",
-        "club_name": "Happy Dog Lodge",
-        "contact_name": "Sara Brueske",
-        "contact_email": "sarab@happydoglodge.com",
-        "event_address": "31158 Palisade St NE, Cambridge, MN 55008, United States",
-        "start_date": "12/1/2026",
-        "start_date_iso": "2026-12-01T00:00:00",
-        "notification_date": "2026-12-01",
-        "end_date": "12/1/2026",
-        "end_date_iso": "2026-12-01T00:00:00",
-        "start_time": "2:00 PM",
-        "end_time": "5:00 PM",
-        "games": [
-          "To Be Determined"
-        ],
-        "additional_event_information_for_participants": "This is a Play for Points event, no placements will be given.",
-        "when_text": "12/01/2026",
-        "event_dates": [
-          "12/1/2026"
-        ]
-      }
-    },
     {
       "id": "db428692575ead012490f4f32fc8d01f4a7d251c37e4c77ee661ffe48b231d99",
       "title": "Mohnton, PA, US - Dec 2nd - Reading Disc Dogs",
@@ -1000,45 +973,6 @@
       }
     },
     {
-      "id": "30deab19cbe0d462092d3361ecb655fcdc25979d7b92c3a1350d38314c38d0e4",
-      "title": "Carencro, LA, US - Dec 13th - Acadiana UpDog at Mill Pond Kennels",
-      "url": "https://updogchallenge.com/events/carencro-la-us-dec-13th-acadiana-updog-at-mill-pond-kennels/",
-      "details": {
-        "title": "Carencro, LA, US – Dec 13th – Acadiana UpDog at Mill Pond Kennels",
-        "club_name": "Acadiana UpDog at Mill Pond Kennels",
-        "contact_name": "Nikki Sonnier",
-        "contact_email": "nikkisonnier@millpondkennels.com",
-        "event_address": "425 Railroad St., Carencro, LA 70520, United States",
-        "start_date": "12/13/2026",
-        "start_date_iso": "2026-12-13T00:00:00",
-        "notification_date": "2026-12-13",
-        "end_date": "12/13/2026",
-        "end_date_iso": "2026-12-13T00:00:00",
-        "start_time": "8:00 AM",
-        "end_time": "5:00 PM",
-        "games": [
-          "Saturday:",
-          "Time Warp",
-          "Greedy",
-          "Fireball",
-          "Far Out",
-          "Sunday:",
-          "Boom!",
-          "Four Way Play",
-          "FunKey",
-          "Spaced Out",
-          "Throw N Go",
-          "Far Out"
-        ],
-        "additional_event_information_for_participants": "Registration link is coming soon. Please join our Facebook Group for the most up to date information:\nhttps://www.facebook.com/groups/acadianaupdog",
-        "prereg_url": "Link will be sent to UpDog HQ as we get closer.",
-        "when_text": "12/13/2026",
-        "event_dates": [
-          "12/13/2026"
-        ]
-      }
-    },
-    {
       "id": "7af51f17f98e7e3072d58ca4a4ee1d1e25378c6f7aa159470cee206f50208161",
       "title": "Tulalip Bay, WA, US - Dec 13th - Evergreen Disc Dogs",
       "url": "https://updogchallenge.com/events/tulalip-bay-wa-us-dec-13th-evergreen-disc-dogs/",
@@ -1194,6 +1128,46 @@
         "when_text": "12/16/2026",
         "event_dates": [
           "12/16/2026"
+        ]
+      }
+    },
+    {
+      "id": "0a4d7eafe1fc40c0075da65f5dcaf5d9270d68134d8c6db3b48eb094951c0e12",
+      "title": "Carencro, LA, US - Dec 19th & 20th - Acadiana UpDog at Mill Pond Kennels",
+      "url": "https://updogchallenge.com/events/carencro-la-us-dec-1920th-acadiana-updog-at-mill-pond-kennels/",
+      "details": {
+        "title": "Carencro, LA, US – Dec 19th & 20th – Acadiana UpDog at Mill Pond Kennels",
+        "club_name": "Acadiana UpDog at Mill Pond Kennels",
+        "contact_name": "Nikki Sonnier",
+        "contact_email": "nikkisonnier@millpondkennels.com",
+        "event_address": "425 Railroad St., Carencro, LA 70520, United States",
+        "start_date": "12/19/2026",
+        "start_date_iso": "2026-12-19T00:00:00",
+        "notification_date": "2026-12-19",
+        "end_date": "12/20/2026",
+        "end_date_iso": "2026-12-20T00:00:00",
+        "start_time": "8:00 AM",
+        "end_time": "5:00 PM",
+        "games": [
+          "Saturday:",
+          "Time Warp",
+          "Greedy",
+          "Fireball",
+          "Far Out",
+          "Sunday:",
+          "Boom!",
+          "Four Way Play",
+          "FunKey",
+          "Spaced Out",
+          "Throw N Go",
+          "Far Out"
+        ],
+        "additional_event_information_for_participants": "Registration link is coming soon. Please join our Facebook Group for the most up to date information:\nhttps://www.facebook.com/groups/acadianaupdog",
+        "prereg_url": "Link will be sent to UpDog HQ as we get closer.",
+        "when_text": "12/19/2026 - 12/20/2026",
+        "event_dates": [
+          "12/19/2026",
+          "12/20/2026"
         ]
       }
     },
