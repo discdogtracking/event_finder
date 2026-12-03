@@ -1,34 +1,7 @@
 {
-  "last_updated": "2026-12-02T01:02:02Z",
-  "count": 92,
+  "last_updated": "2026-12-03T06:07:20Z",
+  "count": 91,
   "events": [
-    {
-      "id": "db428692575ead012490f4f32fc8d01f4a7d251c37e4c77ee661ffe48b231d99",
-      "title": "Mohnton, PA, US - Dec 2nd - Reading Disc Dogs",
-      "url": "https://updogchallenge.com/events/mohnton-pa-us-dec-2nd-reading-disc-dogs/",
-      "details": {
-        "title": "Mohnton, PA, US – Dec 2nd – Reading Disc Dogs",
-        "club_name": "Reading Disc Dogs",
-        "contact_name": "ANN M FLEMMING",
-        "contact_email": "Pandaflemming@yahoo.com",
-        "event_address": "30 Stauffer park lane, Mohnton, PA 19540, United States",
-        "start_date": "12/2/2026",
-        "start_date_iso": "2026-12-02T00:00:00",
-        "notification_date": "2026-12-02",
-        "end_date": "12/2/2026",
-        "end_date_iso": "2026-12-02T00:00:00",
-        "start_time": "10:00 AM",
-        "end_time": "5:00 PM",
-        "games": [
-          "To Be Determined"
-        ],
-        "additional_event_information_for_participants": "Wednesday Lunch Bunch",
-        "when_text": "12/02/2026",
-        "event_dates": [
-          "12/2/2026"
-        ]
-      }
-    },
     {
       "id": "e167a5daaf7edc4c008fb73eafc5d2d3aa58a6d6ddf7c8006d7ff8db97c8bb20",
       "title": "Fayetteville, NC, US - Dec 3rd - Fayetteville Kennel Club",
