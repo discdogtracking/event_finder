@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-04T14:15:57Z",
-  "count": 86,
+  "last_updated": "2026-12-05T15:07:36Z",
+  "count": 85,
   "events": [
     {
       "id": "989a1bfa629358607ce8ef02d3b727365303a3b5f0c13a8971ba35430d2b2592",
@@ -67,33 +67,6 @@
           "12/4/2026",
           "12/5/2026",
           "12/6/2026"
-        ]
-      }
-    },
-    {
-      "id": "bc5d1532ec9722a3ecc34d198410a3daf6854ad33dc7a171c4e30cbb2d455305",
-      "title": "Odenville, AL, US - Dec 5th - CC Canine Air Dogs Club",
-      "url": "https://updogchallenge.com/events/odenville-al-us-dec-5th-cc-canine-air-dogs-club/",
-      "details": {
-        "title": "Odenville, AL, US – Dec 5th – CC Canine Air Dogs Club",
-        "club_name": "CC Canine Air Dogs Club",
-        "contact_name": "Chris Sides",
-        "contact_email": "dcsides1@gmail.com",
-        "event_address": "125 Aspen Ln, Odenville, Alabama 35120, United States",
-        "start_date": "12/5/2026",
-        "start_date_iso": "2026-12-05T00:00:00",
-        "notification_date": "2026-12-05",
-        "end_date": "12/5/2026",
-        "end_date_iso": "2026-12-05T00:00:00",
-        "start_time": "9:00 AM",
-        "end_time": "4:00 PM",
-        "games": [
-          "To Be Determined"
-        ],
-        "additional_event_information_for_participants": "Last Chance for Points! Points only event!",
-        "when_text": "12/05/2026",
-        "event_dates": [
-          "12/5/2026"
         ]
       }
     },
