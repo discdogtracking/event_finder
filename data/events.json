@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-05T15:07:36Z",
-  "count": 85,
+  "last_updated": "2026-12-06T15:07:59Z",
+  "count": 83,
   "events": [
     {
       "id": "989a1bfa629358607ce8ef02d3b727365303a3b5f0c13a8971ba35430d2b2592",
@@ -210,63 +210,6 @@
         "event_dates": [
           "12/5/2026",
           "12/6/2026"
-        ]
-      }
-    },
-    {
-      "id": "aca967d961e8930840dbd278cc4925749f149d4afbcdebf3b19400abb9d31696",
-      "title": "Julian, NC, US - Dec 5th - Quicksilver Canine",
-      "url": "https://updogchallenge.com/events/julian-nc-us-dec-5th-quicksilver-canine/",
-      "details": {
-        "title": "Julian, NC, US – Dec 5th – Quicksilver Canine",
-        "club_name": "Quicksilver Canine",
-        "contact_name": "Leerie Jenkins",
-        "contact_email": "leerie.jenkins@gmail.com",
-        "event_address": "5600 Clarence Rd, Julian, NC 27283, United States",
-        "start_date": "12/5/2026",
-        "start_date_iso": "2026-12-05T00:00:00",
-        "notification_date": "2026-12-05",
-        "end_date": "12/5/2026",
-        "end_date_iso": "2026-12-05T00:00:00",
-        "start_time": "9:00 AM",
-        "end_time": "5:00 PM",
-        "games": [
-          "To Be Determined"
-        ],
-        "when_text": "12/05/2026",
-        "event_dates": [
-          "12/5/2026"
-        ]
-      }
-    },
-    {
-      "id": "3dcf27e067abfb56d1aad93b98f50c260d5b975730dd511d3f280e7395384e56",
-      "title": "Brandywine, MD, US - Dec 5th - NOVA Disc Dogs",
-      "url": "https://updogchallenge.com/events/brandywine-md-us-dec-5th-nova-disc-dogs/",
-      "details": {
-        "title": "Brandywine, MD, US – Dec 5th – NOVA Disc Dogs",
-        "club_name": "NOVA Disc Dogs",
-        "contact_name": "Birgit Locklear",
-        "contact_email": "bjlocklear@gmail.com",
-        "event_address": "BFF Pet Services, 4611 Wilkerson Road, Brandywine, Maryland 20613, United States",
-        "start_date": "12/5/2026",
-        "start_date_iso": "2026-12-05T00:00:00",
-        "notification_date": "2026-12-05",
-        "end_date": "12/5/2026",
-        "end_date_iso": "2026-12-05T00:00:00",
-        "start_time": "1:30 PM",
-        "end_time": "5:00 PM",
-        "games": [
-          "Fireball",
-          "Spaced Out",
-          "Throw N Go",
-          "To Be Determined"
-        ],
-        "additional_event_information_for_participants": "Points Only Event! Due to the small event and early dark, we have to limit to 20 runs a game. If time allows, Players Choice will be offered.",
-        "prereg_url": "https://www.cognitoforms.com/NoVADogSports/ChesapeakeUpDogDecember2026UpDogRegistrationForm",
-        "when_text": "12/05/2026",
-        "event_dates": [
-          "12/5/2026"
         ]
       }
     },
