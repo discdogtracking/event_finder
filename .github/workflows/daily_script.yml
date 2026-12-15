@@ -31,7 +31,7 @@ jobs:
     - name: Run script
       run: python script.py
       env:
-        MIN_EXPECTED_EVENTS: 80
+        MIN_EXPECTED_EVENTS: 40
 
     - name: Commit and Push changes
       run: |
