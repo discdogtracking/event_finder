@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16T01:52:07Z",
-  "count": 65,
+  "last_updated": "2026-12-16T16:39:54Z",
+  "count": 66,
   "events": [
     {
       "id": "05e4c493eab6f4a24867108aa14b624914521db0e6d091c193c10e8abc077312",
@@ -1360,6 +1360,30 @@
         "event_dates": [
           "1/23/2027",
           "1/24/2027"
+        ]
+      }
+    },
+    {
+      "id": "88fc30c6d4cad5ffc16a34d668d19a27975ab77995dec7dbcb7090ce10749c69",
+      "title": "Calgary, AB, CA - Jan 31st - Calgary Disc Dog Club",
+      "url": "https://updogchallenge.com/events/calgary-ab-ca-jan-31st-calgary-disc-dog-club/",
+      "details": {
+        "title": "Calgary, AB, CA – Jan 31st – Calgary Disc Dog Club",
+        "club_name": "Calgary Disc Dog Club",
+        "contact_name": "Kara Bellingham",
+        "contact_email": "kara.marciniak@gmail.com",
+        "event_address": "5151 101 street NW, Calgary, Alberta T3B5L4, Canada",
+        "start_date": "1/31/2027",
+        "start_date_iso": "2027-01-31T00:00:00",
+        "notification_date": "2027-01-31",
+        "end_date": "1/31/2027",
+        "end_date_iso": "2027-01-31T00:00:00",
+        "games": [
+          "To Be Determined"
+        ],
+        "when_text": "01/31/2027",
+        "event_dates": [
+          "1/31/2027"
         ]
       }
     },
