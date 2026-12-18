@@ -1,46 +1,7 @@
 {
-  "last_updated": "2026-12-17T12:17:17Z",
-  "count": 64,
+  "last_updated": "2026-12-18T11:55:55Z",
+  "count": 63,
   "events": [
-    {
-      "id": "788f8f73b51a436b847317a1dbde687c69e45442ea51e52db4199e243124608a",
-      "title": "Gretna, VA, US - Dec 16th & 17th - Leesville Lake Campground",
-      "url": "https://updogchallenge.com/events/gretna-va-us-dec-16th-17th-leesville-lake-campground/",
-      "details": {
-        "title": "Gretna, VA, US – Dec 16th & 17th – Leesville Lake Campground",
-        "club_name": "Leesville Lake Campground",
-        "contact_name": "Tracy Love",
-        "contact_email": "contactus@llcampground.com",
-        "event_address": "3129 Gallows Rd, Gretna, VA 24557, United States",
-        "start_date": "12/16/2026",
-        "start_date_iso": "2026-12-16T00:00:00",
-        "notification_date": "2026-12-16",
-        "end_date": "12/17/2026",
-        "end_date_iso": "2026-12-17T00:00:00",
-        "start_time": "12:00 PM",
-        "end_time": "5:00 PM",
-        "games": [
-          "Boom!",
-          "Fireball",
-          "Four Way Play",
-          "Freestyle",
-          "Frizgility",
-          "FunKey",
-          "Greedy",
-          "7Up",
-          "Spaced Out",
-          "Throw N Go",
-          "Time Warp"
-        ],
-        "additional_event_information_for_participants": "December weekends are crazy busy! Get those last-minute points for UpDif 2027 during the week! We will offer 3 runs of each game. This is a points only event. Camp sites are available for competitors at 10% off regular camping fees. Event registration is available thru the events page for Leesville Lake Campground:\nhttps://llcampground.com/index.html",
-        "prereg_url": "https://llcampground.com/events.html",
-        "when_text": "12/16/2026 - 12/17/2026",
-        "event_dates": [
-          "12/16/2026",
-          "12/17/2026"
-        ]
-      }
-    },
     {
       "id": "0a4d7eafe1fc40c0075da65f5dcaf5d9270d68134d8c6db3b48eb094951c0e12",
       "title": "Carencro, LA, US - Dec 19th & 20th - Acadiana UpDog at Mill Pond Kennels",
@@ -537,6 +498,26 @@
       }
     },
     {
+      "id": "0b931c5a6a49b4ab1036cccec3ae5a9424725125b712f961de5c796d151a5bfa",
+      "title": "Dade City, FL, US - Dec 27th - CFDDC",
+      "url": "https://updogchallenge.com/events/dade-city-fl-us-dec-27th-cfddc/",
+      "details": {
+        "title": "Dade City, FL, US – Dec 27th – CFDDC",
+        "event_address": "Dade City, Florida 18446 Sweetbay Ln, Dade City, FL, 33523",
+        "start_time": "9:00 am",
+        "end_time": "4:00 pm",
+        "when_text": "12/27/2026",
+        "event_dates": [
+          "12/27/2026"
+        ],
+        "start_date": "12/27/2026",
+        "end_date": "12/27/2026",
+        "start_date_iso": "2026-12-27T00:00:00",
+        "end_date_iso": "2026-12-27T00:00:00",
+        "notification_date": "2026-12-27"
+      }
+    },
+    {
       "id": "13abe567dca27b8ae57ce773298d12017a666854cb7090f322b587dc3df53e3e",
       "title": "Dade City, FL, US - Dec 27th - CFDDC",
       "url": "https://updogchallenge.com/events/dade-city-fl-us-dec-27th-cfddc-2/",
@@ -560,26 +541,6 @@
         "event_dates": [
           "12/27/2026"
         ]
-      }
-    },
-    {
-      "id": "0b931c5a6a49b4ab1036cccec3ae5a9424725125b712f961de5c796d151a5bfa",
-      "title": "Dade City, FL, US - Dec 27th - CFDDC",
-      "url": "https://updogchallenge.com/events/dade-city-fl-us-dec-27th-cfddc/",
-      "details": {
-        "title": "Dade City, FL, US – Dec 27th – CFDDC",
-        "event_address": "Dade City, Florida 18446 Sweetbay Ln, Dade City, FL, 33523",
-        "start_time": "9:00 am",
-        "end_time": "4:00 pm",
-        "when_text": "12/27/2026",
-        "event_dates": [
-          "12/27/2026"
-        ],
-        "start_date": "12/27/2026",
-        "end_date": "12/27/2026",
-        "start_date_iso": "2026-12-27T00:00:00",
-        "end_date_iso": "2026-12-27T00:00:00",
-        "notification_date": "2026-12-27"
       }
     },
     {
