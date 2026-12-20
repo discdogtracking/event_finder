@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-19T11:25:52Z",
-  "count": 63,
+  "last_updated": "2026-12-20T11:32:37Z",
+  "count": 58,
   "events": [
     {
       "id": "0a4d7eafe1fc40c0075da65f5dcaf5d9270d68134d8c6db3b48eb094951c0e12",
@@ -39,37 +39,6 @@
         "event_dates": [
           "12/19/2026",
           "12/20/2026"
-        ]
-      }
-    },
-    {
-      "id": "5225d84c7c6e9bccf003cd65f902958cc389b63c6d27e158cfc19069cd8ce0d6",
-      "title": "Elmvale, ON, CA - Dec 19th - GTA High Flyers",
-      "url": "https://updogchallenge.com/events/elmvale-on-ca-dec-19th-gta-high-flyers/",
-      "details": {
-        "title": "Elmvale, ON, CA – Dec 19th – GTA High Flyers",
-        "club_name": "GTA High Flyers",
-        "contact_name": "Ty Fox",
-        "contact_email": "fringedcanines@gmail.com",
-        "event_address": "2830 Old Second Rd North, Elmvale, ON L0L 1p0, Canada",
-        "start_date": "12/19/2026",
-        "start_date_iso": "2026-12-19T00:00:00",
-        "notification_date": "2026-12-19",
-        "end_date": "12/19/2026",
-        "end_date_iso": "2026-12-19T00:00:00",
-        "start_time": "8:00 AM",
-        "end_time": "4:00 PM",
-        "games": [
-          "Boom!",
-          "Four Way Play",
-          "Frizgility",
-          "Greedy",
-          "Throw N Go"
-        ],
-        "additional_event_information_for_participants": "Short field! 20 x 30\nAll games adjusted to short field and Frizgility only level 1",
-        "when_text": "12/19/2026",
-        "event_dates": [
-          "12/19/2026"
         ]
       }
     },
@@ -113,69 +82,6 @@
       }
     },
     {
-      "id": "03eac9d92aee270a7efd84074f48a3dd3a4f8e9032a6fb3eca1f205dd497b091",
-      "title": "Eustis, FL, US - Dec 19th - Central Florida K9",
-      "url": "https://updogchallenge.com/events/eustis-fl-us-dec-19th-central-florida-k9/",
-      "details": {
-        "title": "Eustis, FL, US – Dec 19th – Central Florida K9",
-        "club_name": "Central Florida K9",
-        "contact_name": "Justin Smith",
-        "contact_email": "smithhm.info@gmail.com",
-        "event_address": "27101 CR-44A Eustis FL 32736 United States, Eustis, FL 32736, United States",
-        "start_date": "12/19/2026",
-        "start_date_iso": "2026-12-19T00:00:00",
-        "notification_date": "2026-12-19",
-        "end_date": "12/19/2026",
-        "end_date_iso": "2026-12-19T00:00:00",
-        "start_time": "9:00 AM",
-        "end_time": "3:00 PM",
-        "games": [
-          "Boom!",
-          "Far Out",
-          "Fireball",
-          "Four Way Play",
-          "Frizgility",
-          "FunKey",
-          "Greedy",
-          "7Up",
-          "Spaced Out",
-          "Throw N Go",
-          "Time Warp"
-        ],
-        "additional_event_information_for_participants": "https://www.facebook.com/share/1922Xc26nW/?mibextid=wwXIfr\nPre-Registration link will be in the FB page",
-        "when_text": "12/19/2026",
-        "event_dates": [
-          "12/19/2026"
-        ]
-      }
-    },
-    {
-      "id": "461858ebca031b26faffd4eb634637c94025bc9de563702ae65caaded861933d",
-      "title": "Hillsboro, AL, US - Dec 19th - Unhinged Canines",
-      "url": "https://updogchallenge.com/events/hillsboro-al-us-dec-19th-unhinged-canines/",
-      "details": {
-        "title": "Hillsboro, AL, US – Dec 19th – Unhinged Canines",
-        "club_name": "Unhinged Canines",
-        "contact_name": "Aslyn Estill",
-        "contact_email": "unhingedcanines@gmail.com",
-        "event_address": "439 Co Rd 413, Hillsboro, AL 35643-3726, United States",
-        "start_date": "12/19/2026",
-        "start_date_iso": "2026-12-19T00:00:00",
-        "notification_date": "2026-12-19",
-        "end_date": "12/19/2026",
-        "end_date_iso": "2026-12-19T00:00:00",
-        "start_time": "9:00 AM",
-        "end_time": "2:00 PM",
-        "games": [
-          "To Be Determined"
-        ],
-        "when_text": "12/19/2026",
-        "event_dates": [
-          "12/19/2026"
-        ]
-      }
-    },
-    {
       "id": "91c0251b93dc782f6d2f69e9f410750c85c841b1d37e3cdb50c5bf44a5faddd1",
       "title": "Pilot Mountain, NC, US - Dec 19th & 20th - Jam-Min' Disc Dogs",
       "url": "https://updogchallenge.com/events/pilot-mountain-nc-us-dec-13th-jam-min-disc-dogs-2/",
@@ -214,63 +120,6 @@
         "event_dates": [
           "12/19/2026",
           "12/20/2026"
-        ]
-      }
-    },
-    {
-      "id": "f461bdfa9896b28adc2437f06c10ad9b361c35011013b14f64e77c1032fa5d78",
-      "title": "Seville, OH, US - Dec 19th - Dawg Gone It!",
-      "url": "https://updogchallenge.com/events/seville-oh-us-dec-19th-dawg-gone-it/",
-      "details": {
-        "title": "Seville, OH, US – Dec 19th – Dawg Gone It!",
-        "club_name": "Dawg Gone It!",
-        "contact_name": "Heidi Pitts",
-        "contact_email": "graehm@gmail.com",
-        "start_date": "12/19/2026",
-        "start_date_iso": "2026-12-19T00:00:00",
-        "notification_date": "2026-12-19",
-        "end_date": "12/19/2026",
-        "end_date_iso": "2026-12-19T00:00:00",
-        "start_time": "9:00 AM",
-        "end_time": "6:00 PM",
-        "games": [
-          "To Be Determined"
-        ],
-        "additional_event_information_for_participants": "Indoors, limited buffer, limited indoor crating area",
-        "event_address": "Seville, OH 5628 buffham road, Seville, OH, 44273",
-        "when_text": "12/19/2026",
-        "event_dates": [
-          "12/19/2026"
-        ]
-      }
-    },
-    {
-      "id": "f3a1b2b8b9a38982de182e7229a21c41aa9713e7b3cddbdc3fd323b0a819746f",
-      "title": "Aldergrove, BC, CA - Dec 19th - DogWorks Training Inc",
-      "url": "https://updogchallenge.com/events/aldergrove-bc-ca-dec-19th-dogworks-training-inc/",
-      "details": {
-        "title": "Aldergrove, BC, CA – Dec 19th – DogWorks Training Inc",
-        "club_name": "DogWorks Training Inc.",
-        "contact_name": "Dove Cresswell",
-        "contact_email": "dove.dogworks@gmail.com",
-        "event_address": "26025 48th Ave, Aldergrove, BC v4w1j6, Canada",
-        "start_date": "12/19/2026",
-        "start_date_iso": "2026-12-19T00:00:00",
-        "notification_date": "2026-12-19",
-        "end_date": "12/19/2026",
-        "end_date_iso": "2026-12-19T00:00:00",
-        "start_time": "11:00 AM",
-        "end_time": "5:00 PM",
-        "games": [
-          "Fireball",
-          "Four Way Play",
-          "7Up",
-          "Throw N Go"
-        ],
-        "prereg_url": "https://forms.gle/GmVQBgpYiQUQD6416",
-        "when_text": "12/19/2026",
-        "event_dates": [
-          "12/19/2026"
         ]
       }
     },
@@ -498,26 +347,6 @@
       }
     },
     {
-      "id": "0b931c5a6a49b4ab1036cccec3ae5a9424725125b712f961de5c796d151a5bfa",
-      "title": "Dade City, FL, US - Dec 27th - CFDDC",
-      "url": "https://updogchallenge.com/events/dade-city-fl-us-dec-27th-cfddc/",
-      "details": {
-        "title": "Dade City, FL, US – Dec 27th – CFDDC",
-        "event_address": "Dade City, Florida 18446 Sweetbay Ln, Dade City, FL, 33523",
-        "start_time": "9:00 am",
-        "end_time": "4:00 pm",
-        "when_text": "12/27/2026",
-        "event_dates": [
-          "12/27/2026"
-        ],
-        "start_date": "12/27/2026",
-        "end_date": "12/27/2026",
-        "start_date_iso": "2026-12-27T00:00:00",
-        "end_date_iso": "2026-12-27T00:00:00",
-        "notification_date": "2026-12-27"
-      }
-    },
-    {
       "id": "13abe567dca27b8ae57ce773298d12017a666854cb7090f322b587dc3df53e3e",
       "title": "Dade City, FL, US - Dec 27th - CFDDC",
       "url": "https://updogchallenge.com/events/dade-city-fl-us-dec-27th-cfddc-2/",
@@ -541,6 +370,26 @@
         "event_dates": [
           "12/27/2026"
         ]
+      }
+    },
+    {
+      "id": "0b931c5a6a49b4ab1036cccec3ae5a9424725125b712f961de5c796d151a5bfa",
+      "title": "Dade City, FL, US - Dec 27th - CFDDC",
+      "url": "https://updogchallenge.com/events/dade-city-fl-us-dec-27th-cfddc/",
+      "details": {
+        "title": "Dade City, FL, US – Dec 27th – CFDDC",
+        "event_address": "Dade City, Florida 18446 Sweetbay Ln, Dade City, FL, 33523",
+        "start_time": "9:00 am",
+        "end_time": "4:00 pm",
+        "when_text": "12/27/2026",
+        "event_dates": [
+          "12/27/2026"
+        ],
+        "start_date": "12/27/2026",
+        "end_date": "12/27/2026",
+        "start_date_iso": "2026-12-27T00:00:00",
+        "end_date_iso": "2026-12-27T00:00:00",
+        "notification_date": "2026-12-27"
       }
     },
     {
