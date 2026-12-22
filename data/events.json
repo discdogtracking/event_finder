@@ -1,32 +1,31 @@
 {
-  "last_updated": "2026-12-21T14:03:48Z",
-  "count": 51,
+  "last_updated": "2026-12-22T13:24:07Z",
+  "count": 52,
   "events": [
     {
-      "id": "e28b30601504f601aac39e099fd0c3e15683e827bfe0dc29699c9867ec130626",
-      "title": "Jacksonville, FL, US - Dec 21st - Jacksonville Disc Dogs",
-      "url": "https://updogchallenge.com/events/jacksonville-fl-us-dec-21st-jacksonville-disc-dogs/",
+      "id": "11af1da717b65fe0b733d5ca3e87ce1016b61af3755125b718f171d08d668dfb",
+      "title": "Mohnton, PA, US - Dec 23rd - Reading Disc Dogs",
+      "url": "https://updogchallenge.com/events/mohnton-pa-us-dec-23rd-reading-disc-dogs-2/",
       "details": {
-        "title": "Jacksonville, FL, US – Dec 21st – Jacksonville Disc Dogs",
-        "club_name": "Jacksonville Disc Dogs",
-        "contact_name": "Colleen Hegyi",
-        "contact_email": "jaxdiscdogs@gmail.com",
-        "event_address": "Oceanway Park, 12215 Sago Ave, Jacksonville, FL 32218, United States",
-        "start_date": "12/21/2026",
-        "start_date_iso": "2026-12-21T00:00:00",
-        "notification_date": "2026-12-21",
-        "end_date": "12/21/2026",
-        "end_date_iso": "2026-12-21T00:00:00",
-        "start_time": "7:00 PM",
-        "end_time": "9:00 AM",
+        "title": "Mohnton, PA, US – Dec 23rd – Reading Disc Dogs",
+        "club_name": "Reading Disc Dogs",
+        "contact_name": "ANN M FLEMMING",
+        "contact_email": "Pandaflemming@yahoo.com",
+        "event_address": "30 Stauffer Park Rd, Mohnton, PA 19540, United States",
+        "start_date": "12/23/2026",
+        "start_date_iso": "2026-12-23T00:00:00",
+        "notification_date": "2026-12-23",
+        "end_date": "12/23/2026",
+        "end_date_iso": "2026-12-23T00:00:00",
+        "start_time": "9:00 PM",
+        "end_time": "1:00 PM",
         "games": [
-          "Frizgility",
-          "7Up"
+          "To Be Determined"
         ],
-        "prereg_url": "https://docs.google.com/forms/d/1gCpFjokVMa09w7Pu_8-CCuayDgAyh0iswQ3hidTtQxg/edit",
-        "when_text": "12/21/2026",
+        "additional_event_information_for_participants": "Every eventt is PA weatber dependent. Last year we had snow already. This year we have temperatures in the 60s. Monday night is usually our decision day.",
+        "when_text": "12/23/2026",
         "event_dates": [
-          "12/21/2026"
+          "12/23/2026"
         ]
       }
     },
@@ -417,6 +416,33 @@
         "when_text": "12/30/2026",
         "event_dates": [
           "12/30/2026"
+        ]
+      }
+    },
+    {
+      "id": "1da65b23c7ed5ba084f1a4c665ff1c3cebe12065a49e5028b024219bd8afd0e7",
+      "title": "Mohnton, PA, US - Dec 31st - Reading Disc Dogs",
+      "url": "https://updogchallenge.com/events/mohnton-pa-us-dec-31st-reading-disc-dogs/",
+      "details": {
+        "title": "Mohnton, PA, US – Dec 31st – Reading Disc Dogs",
+        "club_name": "Reading Disc Dogs",
+        "contact_name": "ANN M FLEMMING",
+        "contact_email": "Pandaflemming@yahoo.com",
+        "event_address": "30 Stauffer Park Rd, Mohnton, PA 19540, United States",
+        "start_date": "12/31/2026",
+        "start_date_iso": "2026-12-31T00:00:00",
+        "notification_date": "2026-12-31",
+        "end_date": "12/31/2026",
+        "end_date_iso": "2026-12-31T00:00:00",
+        "start_time": "9:00 PM",
+        "end_time": "1:00 PM",
+        "games": [
+          "To Be Determined"
+        ],
+        "additional_event_information_for_participants": "Every eventt is PA weatber dependent. Last year we had snow already. This year we have temperatures in the 60s. Monday night is usually our decision day.",
+        "when_text": "12/31/2026",
+        "event_dates": [
+          "12/31/2026"
         ]
       }
     },
